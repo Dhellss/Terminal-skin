@@ -2,12 +2,12 @@
 
 # 🖥️ Terminal-skin
 
-**Terminal themes for Arch Linux — hacker, galaxy, heaven and hell.**
+**Terminal themes for Arch Linux — hacker, galaxy, heaven, hell and toxic.**
 
 Each theme is a complete kit: **kitty** + **zsh** + **starship** + **fastfetch** + an animated boot sequence.<br>
 One installer per theme. Your old configs are always backed up first.
 
-![themes](https://img.shields.io/badge/themes-12-8a70b8?style=flat-square)
+![themes](https://img.shields.io/badge/themes-13-8a70b8?style=flat-square)
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
 ![kitty](https://img.shields.io/badge/kitty-terminal-2b1645?style=flat-square)
 ![starship](https://img.shields.io/badge/starship-prompt-dd0b78?style=flat-square&logo=starship&logoColor=white)
@@ -33,6 +33,7 @@ One installer per theme. Your old configs are always backed up first.
 | 10 | [HALO//CTL](./halo-ctl/) | Heaven | Platinum light, halo gold | Light falls from above | `#e8f4ff` `#a0c8e0` `#f5d77a` |
 | 11 | [INFERNO//SH](./inferno-sh/) | Hell | Lava, ember, hellfire | DOOM-style fire | `#ff4500` `#ffb020` `#ff2a00` |
 | 12 | [ABYSS//CTL](./abyss-ctl/) | Hell | Blood red on void black | Screen tears, eyes open | `#e01010` `#f0e6d8` `#7a0000` |
+| 13 | [POISON//PIPE](./poison-pipe/) | Toxic | Toxic green, venom purple, acid | Toxin drips, bubbles rise | `#7cff2e` `#b44dff` `#e6ff3a` |
 
 ---
 
@@ -83,6 +84,15 @@ One installer per theme. Your old configs are always backed up first.
 <tr>
 <td align="center" width="50%"><a href="./inferno-sh/"><img src="./previews/11-inferno-sh.png" alt="INFERNO//SH"><br><b>11 · INFERNO//SH</b></a></td>
 <td align="center" width="50%"><a href="./abyss-ctl/"><img src="./previews/12-abyss-ctl.png" alt="ABYSS//CTL"><br><b>12 · ABYSS//CTL</b></a></td>
+</tr>
+</table>
+
+### ☣️ Toxic — poison, acid and venom
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="./poison-pipe/"><img src="./previews/13-poison-pipe.png" alt="POISON//PIPE"><br><b>13 · POISON//PIPE</b></a></td>
+<td align="center" width="50%"><a href="./poison-pipe/"><img src="./previews/13-poison-pipe-boot.gif" alt="POISON//PIPE boot animation"><br><b>13 · boot animation</b></a></td>
 </tr>
 </table>
 
@@ -141,7 +151,7 @@ ttf-jetbrains-mono-nerd  zsh-autosuggestions  zsh-syntax-highlighting
 ```
 
 The `install.sh` in each theme installs them for you with pacman.
-Every symbol used by themes 03–12 exists in **JetBrainsMono Nerd Font**, so nothing renders as an empty box.
+Every symbol used by themes 03–13 exists in **JetBrainsMono Nerd Font**, so nothing renders as an empty box.
 
 ---
 
@@ -161,6 +171,7 @@ Terminal-skin/
 ├── halo-ctl/            10 · HALO//CTL
 ├── inferno-sh/          11 · INFERNO//SH
 ├── abyss-ctl/           12 · ABYSS//CTL
+├── poison-pipe/         13 · POISON//PIPE
 ├── previews/            screenshots used in this README
 └── README.md
 ```
@@ -170,7 +181,7 @@ Inside every theme folder:
 ```
 <theme>/
 ├── install.sh           one-command installer (backs up first)
-├── uninstall.sh         restores your previous configs (03–12)
+├── uninstall.sh         restores your previous configs (03–13)
 ├── kitty/               kitty.conf + watermark
 ├── starship/            starship.toml
 ├── fastfetch/           config.jsonc + logo
