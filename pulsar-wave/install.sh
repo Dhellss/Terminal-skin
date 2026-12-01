@@ -49,7 +49,7 @@ touch "$HOME/.zshrc"
 cp "$HOME/.zshrc" "$HOME/.zshrc.bak-$STAMP"
 
 # switch off any other Terminal-skin theme so two themes never stack
-for other in "ghostshell/ghostshell.zsh" "redops/redops.zsh" "nebula-drift/nebula-drift.zsh" "void-signal/void-signal.zsh" "seraph-os/seraph-os.zsh" "cloud9/cloud9.zsh" "eden-root/eden-root.zsh" "ascend-sh/ascend-sh.zsh" "halo-ctl/halo-ctl.zsh" "inferno-sh/inferno-sh.zsh" "abyss-ctl/abyss-ctl.zsh" "poison-pipe/poison-pipe.zsh" "lightning-exe/lightning-exe.zsh"; do
+for other in "ghostshell/ghostshell.zsh" "redops/redops.zsh" "nebula-drift/nebula-drift.zsh" "void-signal/void-signal.zsh" "seraph-os/seraph-os.zsh" "cloud9/cloud9.zsh" "eden-root/eden-root.zsh" "ascend-sh/ascend-sh.zsh" "halo-ctl/halo-ctl.zsh" "inferno-sh/inferno-sh.zsh" "abyss-ctl/abyss-ctl.zsh" "daemon-666/daemon-666.zsh" "poison-pipe/poison-pipe.zsh" "lightning-exe/lightning-exe.zsh"; do
   re="${other//./[.]}"
   if grep -qE "^[[:space:]]*[^#[:space:]].*${re}" "$HOME/.zshrc"; then
     sed -i --follow-symlinks -E "\|${re}|{/^[[:space:]]*#/!s/^/# /}" "$HOME/.zshrc"
