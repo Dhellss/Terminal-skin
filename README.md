@@ -2,12 +2,12 @@
 
 # 🖥️ Terminal-skin
 
-**Terminal themes for Arch Linux — hacker, galaxy, heaven, hell, toxic and storm.**
+**Terminal themes for Arch Linux — hacker, galaxy, heaven, hell, toxic, storm and cyber.**
 
 Each theme is a complete kit: **kitty** + **zsh** + **starship** + **fastfetch** + an animated boot sequence.<br>
 One installer per theme. Your old configs are always backed up first.
 
-![themes](https://img.shields.io/badge/themes-15-8a70b8?style=flat-square)
+![themes](https://img.shields.io/badge/themes-16-8a70b8?style=flat-square)
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
 ![kitty](https://img.shields.io/badge/kitty-terminal-2b1645?style=flat-square)
 ![starship](https://img.shields.io/badge/starship-prompt-dd0b78?style=flat-square&logo=starship&logoColor=white)
@@ -36,6 +36,7 @@ One installer per theme. Your old configs are always backed up first.
 | 15 | [DAEMON//666](./daemon-666/) | Hell | Hellfire crimson, molten gold, horns | Summoning circle, eyes open | `#ff1f4b` `#ffb000` `#d9b38c` |
 | 13 | [POISON//PIPE](./poison-pipe/) | Toxic | Toxic green, venom purple, acid | Toxin drips, bubbles rise | `#7cff2e` `#b44dff` `#e6ff3a` |
 | 14 | [LIGHTNING//EXE](./lightning-exe/) | Storm | Black storm sky, electric cyan, lightning | A bolt strikes, the screen flashes | `#4fd6ff` `#a877ff` `#fff35c` |
+| 16 | [NEON//GRID](./neon-grid/) | Cyber | Synthwave sun, hot pink, laser cyan | Sun rises over a scrolling grid, banner flickers on | `#ff2bd6` `#19e3ff` `#ffb547` |
 
 ---
 
@@ -108,6 +109,15 @@ One installer per theme. Your old configs are always backed up first.
 <tr>
 <td align="center" width="50%"><a href="./lightning-exe/"><img src="./previews/14-lightning-exe.png" alt="LIGHTNING//EXE"><br><b>14 · LIGHTNING//EXE</b></a></td>
 <td align="center" width="50%"><a href="./lightning-exe/"><img src="./previews/14-lightning-exe-boot.gif" alt="LIGHTNING//EXE boot animation"><br><b>14 · boot animation</b></a></td>
+</tr>
+</table>
+
+### 🌆 Cyber — synthwave, neon and the grid
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="./neon-grid/"><img src="./previews/16-neon-grid.png" alt="NEON//GRID"><br><b>16 · NEON//GRID</b></a></td>
+<td align="center" width="50%"><a href="./neon-grid/"><img src="./previews/16-neon-grid-boot.gif" alt="NEON//GRID boot animation"><br><b>16 · boot animation</b></a></td>
 </tr>
 </table>
 
@@ -189,6 +199,7 @@ Terminal-skin/
 ├── poison-pipe/         13 · POISON//PIPE
 ├── lightning-exe/       14 · LIGHTNING//EXE
 ├── daemon-666/          15 · DAEMON//666
+├── neon-grid/           16 · NEON//GRID
 ├── previews/            screenshots used in this README
 └── README.md
 ```

@@ -1,0 +1,131 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# NEON//GRID — midnight purple / hot pink / laser cyan prompt
+#
+#   󰖚 NEON  dhell@archbox ▸ ~/projects/terminal-skin ▸  main  ══════ ▸ MEM 34% ▸ 22:35
+#  ╰─◆❯
+
+add_newline = true
+continuation_prompt = '[∙∙ ](#8a6fb0)'
+
+format = """
+[ 󰖚 NEON ](bold fg:#0b0118 bg:#ff2bd6)[](fg:#ff2bd6 bg:#1e0838)\
+$username$hostname$directory$git_branch$git_status\
+$python$nodejs$rust$golang$java$c$docker_context\
+[](fg:#1e0838) \
+$fill\
+$cmd_duration$memory_usage$localip$battery$time
+[╰─](#553a75)$character"""
+
+[fill]
+symbol = '═'
+style = '#2a0f45'
+
+[username]
+show_always = true
+style_user = 'bold fg:#ff2bd6 bg:#1e0838'
+style_root = 'bold blink fg:#ff3860 bg:#1e0838'
+format = '[ $user]($style)'
+
+[hostname]
+ssh_only = false
+ssh_symbol = ' 󰌗'
+style = 'fg:#f3e8ff bg:#1e0838'
+format = '[@](fg:#8a6fb0 bg:#1e0838)[$hostname$ssh_symbol ]($style)'
+
+[directory]
+style = 'bold fg:#ffb547 bg:#1e0838'
+read_only = ' 󰌾'
+read_only_style = 'fg:#ff3860 bg:#1e0838'
+truncation_length = 3
+truncate_to_repo = true
+truncation_symbol = '…/'
+format = '[▸ ](fg:#8a6fb0 bg:#1e0838)[$path]($style)[$read_only]($read_only_style)[ ](fg:#8a6fb0 bg:#1e0838)'
+
+[git_branch]
+symbol = ' '
+style = 'fg:#19e3ff bg:#1e0838'
+format = '[▸ ](fg:#8a6fb0 bg:#1e0838)[$symbol$branch ]($style)'
+
+[git_status]
+style = 'fg:#ffb547 bg:#1e0838'
+format = '([⟦$all_status$ahead_behind⟧ ]($style))'
+
+[character]
+success_symbol = '[◆](bold #19e3ff)[❯](bold #ff2bd6)'
+error_symbol = '[✗](bold #ff3860)[❯](bold #ff2bd6)'
+vimcmd_symbol = '[❮](bold #19e3ff)'
+
+# ── readouts (right side of the top line) ──
+[cmd_duration]
+min_time = 2000
+style = '#ffb547'
+format = ' [󰔟 $duration]($style)'
+
+[memory_usage]
+disabled = false
+threshold = -1
+style = '#f3e8ff'
+format = '[ ▸ ](#553a75)[MEM $ram_pct]($style)'
+
+[localip]
+disabled = false
+ssh_only = false
+style = '#19e3ff'
+format = '[ ▸ ](#553a75)[IP $localipv4]($style)'
+
+[battery]
+full_symbol = '󰁹 '
+charging_symbol = '󰂄 '
+discharging_symbol = '󰂃 '
+format = '[ ▸ ](#553a75)[$symbol$percentage]($style)'
+
+[[battery.display]]
+threshold = 20
+style = 'bold #ff3860'
+
+[[battery.display]]
+threshold = 100
+style = '#4dffa6'
+
+[time]
+disabled = false
+time_format = '%H:%M'
+style = 'bold #ff2bd6'
+format = '[ ▸ ](#553a75)[$time]($style)'
+
+# ── languages (only inside project folders) ──
+[python]
+symbol = '󰌠 '
+style = 'fg:#ffb547 bg:#1e0838'
+format = '[$symbol$version(\($virtualenv\)) ]($style)'
+
+[nodejs]
+symbol = '󰎙 '
+style = 'fg:#4dffa6 bg:#1e0838'
+format = '[$symbol$version ]($style)'
+
+[rust]
+symbol = '󱘗 '
+style = 'fg:#ff3860 bg:#1e0838'
+format = '[$symbol$version ]($style)'
+
+[golang]
+symbol = '󰟓 '
+style = 'fg:#19e3ff bg:#1e0838'
+format = '[$symbol$version ]($style)'
+
+[java]
+symbol = '󰬷 '
+style = 'fg:#ff3860 bg:#1e0838'
+format = '[$symbol$version ]($style)'
+
+[c]
+symbol = '󰙱 '
+style = 'fg:#19e3ff bg:#1e0838'
+format = '[$symbol$version ]($style)'
+
+[docker_context]
+symbol = '󰡨 '
+style = 'fg:#19e3ff bg:#1e0838'
+format = '[$symbol$context ]($style)'

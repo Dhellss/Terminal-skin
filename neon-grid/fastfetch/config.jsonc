@@ -1,0 +1,74 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/logo.txt",
+    "color": {
+      "1": "#ff2bd6",
+      "2": "#19e3ff",
+      "3": "#7a3cff",
+      "4": "#ffb547",
+      "5": "#ff5f8f"
+    },
+    "padding": {
+      "top": 3,
+      "left": 2,
+      "right": 5
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "color": {
+      "keys": "#ff2bd6",
+      "output": "#f3e8ff"
+    },
+    "key": {
+      "width": 11
+    },
+    "percent": {
+      "type": 3,
+      "color": {
+        "green": "#19e3ff",
+        "yellow": "#ffb547",
+        "red": "#ff3860"
+      }
+    },
+    "bar": {
+      "char": {
+        "elapsed": "█",
+        "total": "░"
+      },
+      "border": {
+        "left": "⟦",
+        "right": "⟧"
+      },
+      "color": {
+        "total": "#2a0f45",
+        "border": "#8a6fb0"
+      },
+      "width": 12
+    }
+  },
+  "modules": [
+    {"type": "custom", "format": "═⟦ MAINFRAME ⟧══════════════════════════", "outputColor": "#19e3ff"},
+    {"type": "title", "key": "◈ NODE", "format": "{user-name}@{host-name}"},
+    {"type": "os", "key": "◈ OS", "format": "{name} {arch}"},
+    {"type": "kernel", "key": "◈ KERNEL"},
+    {"type": "uptime", "key": "◈ UPTIME"},
+    {"type": "packages", "key": "◈ PKGS"},
+    {"type": "shell", "key": "◈ SHELL"},
+    {"type": "wm", "key": "◈ WM"},
+    {"type": "terminal", "key": "◈ TERM"},
+    {"type": "custom", "format": "═⟦ HARDWARE ⟧═══════════════════════════", "outputColor": "#19e3ff"},
+    {"type": "cpu", "key": "◈ CPU", "format": "{name} ×{cores-logical}"},
+    {"type": "gpu", "key": "◈ GPU", "format": "{name}"},
+    {"type": "memory", "key": "◈ RAM"},
+    {"type": "disk", "key": "◈ DISK", "folders": "/"},
+    {"type": "battery", "key": "◈ POWER"},
+    {"type": "custom", "format": "═⟦ UPLINK ⟧═════════════════════════════", "outputColor": "#19e3ff"},
+    {"type": "localip", "key": "◈ LAN", "keyColor": "#19e3ff"},
+    {"type": "wifi", "key": "◈ WIFI", "format": "{ssid}", "keyColor": "#19e3ff"},
+    "break",
+    {"type": "colors", "symbol": "square", "paddingLeft": 0}
+  ]
+}
